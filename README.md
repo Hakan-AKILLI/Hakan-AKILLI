@@ -2,7 +2,7 @@
 
 
 
-Ostim Teknik Üniversitesi'nde Bilgisayar Mühendisliği öğrencisiyim. Son zamanlarda İnfodif stajım gereği java springboot üzerimde üzerin de çalışmaktayım. Kariyerime backend developer olarak devam etmek istiyorum. 
+Ostim Teknik Üniversitesi'nde Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. (Gpa: 3.39) Son zamanlarda İnfodif stajım gereği java springboot üzerimde üzerin de çalışmaktayım. Kariyerime backend developer olarak devam etmek istiyorum. 
 
 ---
 
