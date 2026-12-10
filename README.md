@@ -7,7 +7,7 @@
 
 **Computer Engineering Senior** at Ostim Technical University (**GPA: 3.39**) focused on **Java & Spring Boot** backend engineering and full-stack development with **React & TypeScript**.
 
-I enjoy building clean, maintainable RESTful APIs, working with relational databases, writing reliable automated tests, and exploring network security. Currently open to **long-term internship** and **junior backend/full-stack** opportunities, and actively preparing to contribute to open-source projects.
+I enjoy building clean, maintainable RESTful APIs, working with relational databases, writing reliable automated tests, and exploring network security. Currently open to **long-term internship** and **junior backend/full-stack** opportunities.
 
 <a href="https://www.linkedin.com/in/Hakan-AKILLI"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="20" alt="LinkedIn" /></a>
 <a href="mailto:hakan.akilli.74@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" height="20" alt="Email" /></a>
