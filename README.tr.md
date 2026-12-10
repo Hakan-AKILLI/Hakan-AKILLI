@@ -7,7 +7,7 @@
 
 Ostim Teknik Üniversitesi **Bilgisayar Mühendisliği son sınıf** öğrencisiyim (**GNO: 3.39**); **Java & Spring Boot** backend geliştirme ve **React & TypeScript** ile full-stack geliştirme alanlarına odaklanıyorum.
 
-Temiz ve sürdürülebilir RESTful API'ler geliştirmekten, ilişkisel veritabanlarıyla çalışmaktan, güvenilir otomatik testler yazmaktan ve ağ güvenliği üzerine çalışmaktan keyif alıyorum. Şu anda **uzun dönem staj** ve **junior backend/full-stack** fırsatlarına açığım ve aktif olarak açık kaynak projelere katkı sağlamaya hazırlanıyorum.
+Temiz ve sürdürülebilir RESTful API'ler geliştirmekten, ilişkisel veritabanlarıyla çalışmaktan, güvenilir otomatik testler yazmaktan ve ağ güvenliği üzerine çalışmaktan keyif alıyorum. Şu anda **uzun dönem staj** ve **junior backend/full-stack** fırsatlarına açığım.
 
 <a href="https://www.linkedin.com/in/Hakan-AKILLI"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="20" alt="LinkedIn" /></a>
 <a href="mailto:hakan.akilli.74@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" height="20" alt="E-posta" /></a>
