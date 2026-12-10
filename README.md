@@ -1,6 +1,6 @@
 #  Merhaba, ben Hakan Akıllı
  
-Ostim Teknik Üniversitesi **Bilgisayar Mühendisliği son sınıf** öğrencisiyim (GNO: 3.39). Java ve Spring Boot ile backend geliştirmeye odaklanıyorum; React ile arayüz tarafında da uçtan uca ürünler 
+Ostim Teknik Üniversitesi **Bilgisayar Mühendisliği son sınıf** öğrencisiyim (GNO: 3.39). Java ve Spring Boot ile backend geliştirmeye odaklanıyorum; React ile arayüz tarafında da uçtan uca ürünler geliştirebiliyorum 
  
 Şu an **uzun dönem staj** arıyorum.
  
