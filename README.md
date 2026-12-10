@@ -3,7 +3,7 @@
   <a href="https://github.com/Hakan-AKILLI/Hakan-AKILLI/blob/main/README.tr.md"><img src="https://img.shields.io/badge/TR-T%C3%BCrk%C3%A7e-555555?style=flat-square" height="20" alt="Türkçe" /></a>
 </p>
 
-# Hi, I'm Hakan Akıllı 👋
+# Hi, I'm Hakan Akıllı 
 
 **Computer Engineering Senior** at Ostim Technical University (**GPA: 3.39**) focused on **Java & Spring Boot** backend engineering and full-stack development with **React & TypeScript**.
 
